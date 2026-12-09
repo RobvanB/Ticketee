@@ -61,6 +61,6 @@ group :development do
 end
 
 group :test do
-  gem "capybara", "~> 2.4"
+  gem "capybara", "~> 3.40"
   gem "factory_bot_rails"
 end
